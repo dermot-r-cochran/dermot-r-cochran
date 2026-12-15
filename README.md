@@ -14,6 +14,7 @@ The thesis taught one lesson that still shapes my work: software looks correct u
 - [Voting](https://github.com/dermot-r-cochran/Voting): deterministic proportional allocation in exact arithmetic, with conservation asserted at every phase
 - [Architecture Definition Model](https://github.com/dermot-r-cochran/architecture-definition-model): keeping the architecture of generative-AI systems explicit, human-owned and auditable
 - [EPISTEME (swarm)](https://github.com/dermot-r-cochran/swarm): beliefs, evidence and revision as explicit, auditable primitives
+- [careful-memory](https://github.com/dermot-r-cochran/careful-memory): long-term memory for LLM agents in which the model only proposes a belief and deterministic gates decide whether it is stored; confidence is computed from the evidence for and against, and old evidence counts for less
 - [hybrid-agent](https://github.com/dermot-r-cochran/hybrid-agent): a small engineering agent in which deterministic code owns routing, state, numbers and verification, and the model only proposes; nothing is executed, and every report ends awaiting human review
 - [Engineering Intelligence](https://github.com/dermot-r-cochran/engineering-intelligence): how people, repositories, evaluation frameworks and AI work together, with evidence over assertion and human judgement over automation
 
