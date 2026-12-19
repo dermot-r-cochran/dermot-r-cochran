@@ -8,7 +8,7 @@ The GitHub profile README for `dermot-r-cochran`: one file, `README.md`, shown a
 
 ## Rules for the README
 
-- **It leads with the engineering work.** The thesis, the degrees and the repositories under *Where that line continues* come first. The novel and the photography appear under *Elsewhere* as personal projects.
+- **It leads with the engineering work.** The thesis, the degrees and the repositories under *Where that line continues* come first. The series and the photography appear under *Elsewhere* as personal projects.
 - **Only public repositories are named or linked.** A private repository is never named here, described in detail or linked.
 - **No workplace detail.** Nothing about an employer, its projects, its organisations or its systems appears here.
 - **Each listed repository gets one line**: a link, then what it does in plain words. No badges, statistics or calls to action.
